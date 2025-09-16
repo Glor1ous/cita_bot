@@ -1,0 +1,323 @@
+2025-09-06T09:39:11.283111+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:39:15.374715+0300 | ERROR | Application error: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-09-06T09:39:15.374715+0300 | INFO | Stopping CITA Bot...
+2025-09-06T09:39:15.374715+0300 | INFO | Stopping Telegram bot...
+2025-09-06T09:39:15.374715+0300 | INFO | Stopping lot manager...
+2025-09-06T09:39:15.374715+0300 | INFO | CITA hunter stopped
+2025-09-06T09:39:15.375681+0300 | INFO | CITA Bot stopped
+2025-09-06T09:40:21.947149+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:40:22.049874+0300 | INFO | Database initialized
+2025-09-06T09:40:22.049874+0300 | INFO | Loaded 3 proxies
+2025-09-06T09:40:22.049874+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T09:40:22.049874+0300 | INFO | Resource manager initialized
+2025-09-06T09:40:22.049874+0300 | INFO | Resource manager initialized
+2025-09-06T09:40:22.050913+0300 | INFO | All components started successfully
+2025-09-06T09:40:22.050913+0300 | INFO | Starting Telegram bot...
+2025-09-06T09:40:22.050913+0300 | INFO | Starting lot manager...
+2025-09-06T09:40:22.050913+0300 | INFO | Starting CITA hunter...
+2025-09-06T09:40:22.052906+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:40:22.052906+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:40:52.053883+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:41:22.061678+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:41:22.061678+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:41:52.074864+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:42:22.060520+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:42:22.091440+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:42:52.108508+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:43:22.063810+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:43:22.125645+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:43:52.133957+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:44:02.464927+0300 | INFO | Started lot a957a0cf-d6c0-48e5-b45f-939797d2f31c for Илья Пушин
+2025-09-06T09:44:02.526581+0300 | INFO | Created new lot a957a0cf-d6c0-48e5-b45f-939797d2f31c for Илья Пушин
+2025-09-06T09:44:22.070342+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:44:22.148271+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:44:52.162953+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:45:10.447819+0300 | ERROR | Error generating Excel report: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'procedure,\n                            JSON_UNQUOTE(JSON_EXTRACT(config, '$.p...' at line 6")
+2025-09-06T09:45:10.448818+0300 | ERROR | Error generating report: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'procedure,\n                            JSON_UNQUOTE(JSON_EXTRACT(config, '$.p...' at line 6")
+2025-09-06T09:45:22.086303+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:45:22.150019+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:45:52.166034+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:46:22.096079+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:46:22.188107+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:46:52.187116+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:47:22.104472+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:47:22.195779+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:47:52.214184+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:48:22.110540+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:48:22.234866+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:48:52.241113+0300 | ERROR | Error getting active lots: 'Connection' object has no attribute 'fetch'
+2025-09-06T09:49:03.423810+0300 | INFO | Stopping CITA Bot...
+2025-09-06T09:49:03.423810+0300 | INFO | Stopping Telegram bot...
+2025-09-06T09:49:03.423810+0300 | INFO | Stopping lot manager...
+2025-09-06T09:49:03.423810+0300 | INFO | CITA hunter stopped
+2025-09-06T09:49:03.423810+0300 | INFO | CITA Bot stopped
+2025-09-06T09:49:06.571572+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:49:06.586381+0300 | INFO | Database initialized
+2025-09-06T09:49:06.586381+0300 | INFO | Loaded 3 proxies
+2025-09-06T09:49:06.586381+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T09:49:06.586381+0300 | INFO | Resource manager initialized
+2025-09-06T09:49:06.586381+0300 | INFO | Resource manager initialized
+2025-09-06T09:49:06.586381+0300 | INFO | All components started successfully
+2025-09-06T09:49:06.586381+0300 | INFO | Starting Telegram bot...
+2025-09-06T09:49:06.586381+0300 | INFO | Starting lot manager...
+2025-09-06T09:49:06.587407+0300 | INFO | Starting CITA hunter...
+2025-09-06T09:49:06.588374+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:49:37.068039+0300 | ERROR | Error filling form for lot a957a0cf-d6c0-48e5-b45f-939797d2f31c: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'policia_extranjeria')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T09:50:12.662084+0300 | ERROR | Error checking expired lots: unsupported format character 'Y' (0x59) at index 206
+2025-09-06T09:50:16.206233+0300 | INFO | Stopping CITA Bot...
+2025-09-06T09:50:16.206233+0300 | INFO | Stopping Telegram bot...
+2025-09-06T09:50:16.206233+0300 | INFO | Stopping lot manager...
+2025-09-06T09:50:16.206233+0300 | INFO | CITA hunter stopped
+2025-09-06T09:50:16.206233+0300 | INFO | CITA Bot stopped
+2025-09-06T09:50:18.865594+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:50:18.880584+0300 | INFO | Database initialized
+2025-09-06T09:50:18.880584+0300 | INFO | Loaded 3 proxies
+2025-09-06T09:50:18.880584+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T09:50:18.880584+0300 | INFO | Resource manager initialized
+2025-09-06T09:50:18.880584+0300 | INFO | Resource manager initialized
+2025-09-06T09:50:18.880584+0300 | INFO | All components started successfully
+2025-09-06T09:50:18.880584+0300 | INFO | Starting Telegram bot...
+2025-09-06T09:50:18.880584+0300 | INFO | Starting lot manager...
+2025-09-06T09:50:18.881580+0300 | INFO | Starting CITA hunter...
+2025-09-06T09:50:18.882548+0300 | ERROR | Error checking expired lots: %d format: a real number is required, not str
+2025-09-06T09:50:45.956890+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:50:45.970501+0300 | INFO | Database initialized
+2025-09-06T09:50:45.970501+0300 | INFO | Loaded 3 proxies
+2025-09-06T09:50:45.970501+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T09:50:45.970501+0300 | INFO | Resource manager initialized
+2025-09-06T09:50:45.971498+0300 | INFO | Resource manager initialized
+2025-09-06T09:50:45.971498+0300 | INFO | All components started successfully
+2025-09-06T09:50:45.971498+0300 | INFO | Starting Telegram bot...
+2025-09-06T09:50:45.971498+0300 | INFO | Starting lot manager...
+2025-09-06T09:50:45.971498+0300 | INFO | Starting CITA hunter...
+2025-09-06T09:51:10.516068+0300 | ERROR | Error filling form for lot a957a0cf-d6c0-48e5-b45f-939797d2f31c: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'policia_extranjeria')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T09:55:28.370120+0300 | INFO | Stopping CITA Bot...
+2025-09-06T09:55:28.370120+0300 | INFO | Stopping Telegram bot...
+2025-09-06T09:55:28.370120+0300 | INFO | Stopping lot manager...
+2025-09-06T09:55:28.370120+0300 | INFO | CITA hunter stopped
+2025-09-06T09:55:28.371118+0300 | INFO | CITA Bot stopped
+2025-09-06T09:58:41.602737+0300 | INFO | Starting CITA Bot...
+2025-09-06T09:58:41.615703+0300 | INFO | Database initialized
+2025-09-06T09:58:41.615703+0300 | INFO | Loaded 3 proxies
+2025-09-06T09:58:41.615703+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T09:58:41.615703+0300 | INFO | Resource manager initialized
+2025-09-06T09:58:41.615703+0300 | INFO | Resource manager initialized
+2025-09-06T09:58:41.616700+0300 | INFO | All components started successfully
+2025-09-06T09:58:41.616700+0300 | INFO | Starting Telegram bot...
+2025-09-06T09:58:41.616700+0300 | INFO | Starting lot manager...
+2025-09-06T09:58:41.616700+0300 | INFO | Starting CITA hunter...
+2025-09-06T09:59:07.148694+0300 | ERROR | Error filling form for lot a957a0cf-d6c0-48e5-b45f-939797d2f31c: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'policia_extranjeria')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T09:59:14.096141+0300 | ERROR | Error generating Excel report: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'procedure,\n                            JSON_UNQUOTE(JSON_EXTRACT(config, '$.p...' at line 6")
+2025-09-06T09:59:14.097139+0300 | ERROR | Error generating report: (1064, "You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'procedure,\n                            JSON_UNQUOTE(JSON_EXTRACT(config, '$.p...' at line 6")
+2025-09-06T10:00:48.849174+0300 | INFO | Created new lot e67458fc-4afb-4971-9e3b-bd63970e8a27 for Илья Пушин
+2025-09-06T10:00:53.556297+0300 | INFO | Started lot e67458fc-4afb-4971-9e3b-bd63970e8a27 for Илья Пушин
+2025-09-06T10:03:29.450021+0300 | INFO | Stopping CITA Bot...
+2025-09-06T10:03:29.450021+0300 | INFO | Stopping Telegram bot...
+2025-09-06T10:03:29.451018+0300 | INFO | Stopping lot manager...
+2025-09-06T10:03:29.451018+0300 | INFO | CITA hunter stopped
+2025-09-06T10:03:29.451018+0300 | INFO | CITA Bot stopped
+2025-09-06T10:03:32.309399+0300 | INFO | Starting CITA Bot...
+2025-09-06T10:03:32.323332+0300 | INFO | Database initialized
+2025-09-06T10:03:32.323332+0300 | INFO | Loaded 3 proxies
+2025-09-06T10:03:32.323332+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T10:03:32.323332+0300 | INFO | Resource manager initialized
+2025-09-06T10:03:32.324329+0300 | INFO | Resource manager initialized
+2025-09-06T10:03:32.324329+0300 | INFO | All components started successfully
+2025-09-06T10:03:32.324329+0300 | INFO | Starting Telegram bot...
+2025-09-06T10:03:32.324329+0300 | INFO | Starting lot manager...
+2025-09-06T10:03:32.324329+0300 | INFO | Starting CITA hunter...
+2025-09-06T10:03:58.454108+0300 | ERROR | Error filling form for lot a957a0cf-d6c0-48e5-b45f-939797d2f31c: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'policia_extranjeria')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T10:04:12.232185+0300 | ERROR | Error generating Excel report: Cannot save file into a non-existent directory: '\tmp'
+2025-09-06T10:04:12.232185+0300 | ERROR | Error generating report: Cannot save file into a non-existent directory: '\tmp'
+2025-09-06T10:04:46.587904+0300 | ERROR | Error filling form for lot e67458fc-4afb-4971-9e3b-bd63970e8a27: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'tie_renewal')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T10:05:28.848150+0300 | INFO | Stopping CITA Bot...
+2025-09-06T10:05:28.848150+0300 | INFO | Stopping Telegram bot...
+2025-09-06T10:05:28.848150+0300 | INFO | Stopping lot manager...
+2025-09-06T10:05:28.848150+0300 | INFO | CITA hunter stopped
+2025-09-06T10:05:28.848150+0300 | INFO | CITA Bot stopped
+2025-09-06T10:05:31.707586+0300 | INFO | Starting CITA Bot...
+2025-09-06T10:05:31.719524+0300 | INFO | Database initialized
+2025-09-06T10:05:31.719524+0300 | INFO | Loaded 3 proxies
+2025-09-06T10:05:31.720522+0300 | INFO | Loaded 10 phone numbers
+2025-09-06T10:05:31.720522+0300 | INFO | Resource manager initialized
+2025-09-06T10:05:31.720522+0300 | INFO | Resource manager initialized
+2025-09-06T10:05:31.720522+0300 | INFO | All components started successfully
+2025-09-06T10:05:31.720522+0300 | INFO | Starting Telegram bot...
+2025-09-06T10:05:31.720522+0300 | INFO | Starting lot manager...
+2025-09-06T10:05:31.720522+0300 | INFO | Starting CITA hunter...
+2025-09-06T10:05:36.130951+0300 | INFO | Generated Excel report: C:\Users\pushi\AppData\Local\Temp\cita_report_20250906_100535.xlsx
+2025-09-06T10:05:57.884100+0300 | ERROR | Error filling form for lot e67458fc-4afb-4971-9e3b-bd63970e8a27: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'tie_renewal')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T10:06:59.574505+0300 | ERROR | Error filling form for lot a957a0cf-d6c0-48e5-b45f-939797d2f31c: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//a[contains(text(), 'policia_extranjeria')]"}
+  (Session info: chrome=139.0.7258.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7179a3d85+79397]
+	GetHandleVerifier [0x0x7ff7179a3de0+79488]
+	(No symbol) [0x0x7ff71774c0fa]
+	(No symbol) [0x0x7ff7177a2fd6]
+	(No symbol) [0x0x7ff7177a328c]
+	(No symbol) [0x0x7ff7177f6537]
+	(No symbol) [0x0x7ff7177cb1df]
+	(No symbol) [0x0x7ff7177f3344]
+	(No symbol) [0x0x7ff7177caf73]
+	(No symbol) [0x0x7ff7177941b1]
+	(No symbol) [0x0x7ff717794f43]
+	GetHandleVerifier [0x0x7ff717c6e1ed+3005069]
+	GetHandleVerifier [0x0x7ff717c6831d+2980797]
+	GetHandleVerifier [0x0x7ff717c87e0d+3110573]
+	GetHandleVerifier [0x0x7ff7179bd6de+184190]
+	GetHandleVerifier [0x0x7ff7179c516f+215567]
+	GetHandleVerifier [0x0x7ff7179ac974+115220]
+	GetHandleVerifier [0x0x7ff7179acb29+115657]
+	GetHandleVerifier [0x0x7ff717993268+11016]
+	BaseThreadInitThunk [0x0x7ffa5a867374+20]
+	RtlUserThreadStart [0x0x7ffa5af7cc91+33]
+
+2025-09-06T10:07:09.374412+0300 | INFO | Stopping CITA Bot...
+2025-09-06T10:07:09.374412+0300 | INFO | Stopping Telegram bot...
+2025-09-06T10:07:09.374412+0300 | INFO | Stopping lot manager...
+2025-09-06T10:07:09.374412+0300 | INFO | CITA hunter stopped
+2025-09-06T10:07:09.375410+0300 | INFO | CITA Bot stopped

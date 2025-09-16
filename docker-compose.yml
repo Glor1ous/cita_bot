@@ -1,0 +1,53 @@
+version: '3.8'
+
+services:
+  cita-bot:
+    build: .
+    container_name: cita-bot
+    restart: unless-stopped
+    environment:
+      - TELEGRAM_TOKEN=${TELEGRAM_TOKEN}
+      - ADMIN_CHAT_ID=${ADMIN_CHAT_ID}
+      - DATABASE_URL=postgresql://cita_user:cita_pass@postgres:5432/cita_db
+      - REDIS_URL=redis://redis:6379
+      - PROXY_PROVIDER_API=${PROXY_PROVIDER_API}
+      - PROXY_USER=${PROXY_USER}
+      - PROXY_PASS=${PROXY_PASS}
+      - SMS_PROVIDER_API=${SMS_PROVIDER_API}
+      - SMS_API_KEY=${SMS_API_KEY}
+      - CAPTCHA_API_KEY=${CAPTCHA_API_KEY}
+    volumes:
+      - ./logs:/app/logs
+      - ./reports:/app/reports
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - cita-network
+
+  postgres:
+    image: postgres:15
+    container_name: cita-postgres
+    restart: unless-stopped
+    environment:
+      - POSTGRES_DB=cita_db
+      - POSTGRES_USER=cita_user
+      - POSTGRES_PASSWORD=cita_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - cita-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: cita-redis
+    restart: unless-stopped
+    networks:
+      - cita-network
+
+volumes:
+  postgres_data:
+
+networks:
+  cita-network:
+    driver: bridge
